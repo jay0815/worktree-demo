@@ -1,0 +1,26 @@
+tests/api/errors.test.ts
+  6334f1a4b57d44bb 1-24
+src/api/errors.ts
+  6334f1a4b57d44bb 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "9c1aecc5479ba2da044505cc9570f482145c1fda",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 31,
+      "total_deletions": 0,
+      "accepted_lines": 31,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/8f08a9b5c484dc1ad820282b043abbc4ec3343d38d818d82b21d469fc1edf758"
+    }
+  }
+}
