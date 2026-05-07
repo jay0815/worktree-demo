@@ -1,0 +1,26 @@
+src/db.ts
+  6334f1a4b57d44bb 2,19,22-28,33,37-50
+tests/db.test.ts
+  6334f1a4b57d44bb 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "643c64c0e694e46f44d5640a5d37cdb9ac6393bd",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 54,
+      "total_deletions": 3,
+      "accepted_lines": 54,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/ee6d7e435141189d65c0f532b70719e86aa42a18a77ae42ea25418e9f6368c26"
+    }
+  }
+}
