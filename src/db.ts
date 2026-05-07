@@ -1,4 +1,5 @@
 import Database from 'better-sqlite3';
+import { PageParams } from './api/pagination';
 
 const db = new Database('todos.db');
 
@@ -15,16 +16,38 @@ export interface Todo {
   id: number;
   title: string;
   completed: boolean;
-  created_at: string;
+  createdAt: string;
+}
+
+export function rowToTodo(row: any): Todo {
+  return {
+    id: row.id,
+    title: row.title,
+    completed: Boolean(row.completed),
+    createdAt: row.created_at,
+  };
 }
 
 export const todoDB = {
   getAll(): Todo[] {
-    return db.prepare('SELECT * FROM todos ORDER BY created_at DESC').all() as Todo[];
+    return db.prepare('SELECT * FROM todos ORDER BY created_at DESC').all().map(rowToTodo);
   },
 
   getById(id: number): Todo | undefined {
-    return db.prepare('SELECT * FROM todos WHERE id = ?').get(id) as Todo | undefined;
+    const row = db.prepare('SELECT * FROM todos WHERE id = ?').get(id);
+    return row ? rowToTodo(row) : undefined;
+  },
+
+  list(page: PageParams): Todo[] {
+    return db
+      .prepare('SELECT * FROM todos ORDER BY created_at DESC LIMIT ? OFFSET ?')
+      .all(page.pageSize, page.offset)
+      .map(rowToTodo);
+  },
+
+  count(): number {
+    const row = db.prepare('SELECT COUNT(*) as count FROM todos').get() as { count: number };
+    return row.count;
   },
 
   create(title: string): Todo {
