@@ -1,0 +1,28 @@
+tsconfig.json
+  6334f1a4b57d44bb 11,13
+tsconfig.test.json
+  6334f1a4b57d44bb 1-7
+jest.config.js
+  6334f1a4b57d44bb 6-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "797298c35c9819099dbaca5ecd4fa231eecc4170",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 3,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/dad3590e8add476009869940c88b38a872ba11027735968fe6a7bcb7e1ee24ef"
+    }
+  }
+}
