@@ -1,0 +1,26 @@
+tests/routes/todos.test.ts
+  6334f1a4b57d44bb 1-118
+src/routes/todos.ts
+  6334f1a4b57d44bb 2-12,14-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "1590dc537de0e4afcf7ed2e0f3922c3ba4841cd5",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 213,
+      "total_deletions": 0,
+      "accepted_lines": 213,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/fd02353b160bb2820a44423eac9a1955bbaea04921a2987b0a0d74caecb2d361"
+    }
+  }
+}
