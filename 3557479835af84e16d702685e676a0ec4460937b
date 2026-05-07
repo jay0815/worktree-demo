@@ -1,0 +1,24 @@
+docs/superpowers/specs/2026-05-07-unified-api-spec-design.md
+  6334f1a4b57d44bb 1-275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "3557479835af84e16d702685e676a0ec4460937b",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 275,
+      "total_deletions": 0,
+      "accepted_lines": 275,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/83af8603ddd6b8aa8601451ae60453ad9d02912c6b2191c0d1c1dedfbf67e114"
+    }
+  }
+}
