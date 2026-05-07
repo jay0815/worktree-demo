@@ -1,0 +1,52 @@
+src/server.ts
+  cc7486928516d90d 1-8
+src/utils/errors.ts
+  cc7486928516d90d 1-25
+tests/todo.service.test.ts
+  cc7486928516d90d 1-90
+src/middlewares/error.middleware.ts
+  cc7486928516d90d 1-21
+package.json
+  cc7486928516d90d 4-6,8-12,14-18,21-31
+src/services/todo.service.ts
+  cc7486928516d90d 1-116
+src/types/todo.ts
+  cc7486928516d90d 1-35
+src/utils/validate.ts
+  cc7486928516d90d 1-113
+src/app.ts
+  cc7486928516d90d 1-19
+src/utils/response.ts
+  cc7486928516d90d 1-31
+tsconfig.json
+  cc7486928516d90d 1-25
+src/routes/todo.routes.ts
+  cc7486928516d90d 1-13
+README.md
+  cc7486928516d90d 1-234
+.gitignore
+  cc7486928516d90d 1-5
+src/controllers/todo.controller.ts
+  cc7486928516d90d 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "032c38c148fbd2793cdeaf983e7e0bc931d95523",
+  "prompts": {
+    "cc7486928516d90d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9974b41-ee22-44ef-9f14-596924a63712",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 842,
+      "total_deletions": 16,
+      "accepted_lines": 831,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/5f6d388a9320a1ac153c297d617d45cad881a5202292886abe45fcfc2ab02f1d"
+    }
+  }
+}
