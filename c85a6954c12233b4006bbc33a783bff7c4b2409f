@@ -1,0 +1,26 @@
+tests/api/pagination.test.ts
+  6334f1a4b57d44bb 1-40
+src/api/pagination.ts
+  6334f1a4b57d44bb 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "c85a6954c12233b4006bbc33a783bff7c4b2409f",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 59,
+      "total_deletions": 0,
+      "accepted_lines": 59,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/13d5392e527173586858b898790164765a7f70bf2cff91274c4ebcd9b2c0cfd4"
+    }
+  }
+}
