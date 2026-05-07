@@ -19,12 +19,20 @@ export interface Todo {
   createdAt: string;
 }
 
-export function rowToTodo(row: any): Todo {
+interface TodoRow {
+  id: number;
+  title: string;
+  completed: number;
+  created_at: string;
+}
+
+export function rowToTodo(row: unknown): Todo {
+  const r = row as TodoRow;
   return {
-    id: row.id,
-    title: row.title,
-    completed: Boolean(row.completed),
-    createdAt: row.created_at,
+    id: r.id,
+    title: r.title,
+    completed: Boolean(r.completed),
+    createdAt: r.created_at,
   };
 }
 
@@ -46,8 +54,8 @@ export const todoDB = {
   },
 
   count(): number {
-    const row = db.prepare('SELECT COUNT(*) as count FROM todos').get() as { count: number };
-    return row.count;
+    const row = db.prepare('SELECT COUNT(*) as count FROM todos').get();
+    return (row as { count: number }).count;
   },
 
   create(title: string): Todo {

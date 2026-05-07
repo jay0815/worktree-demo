@@ -5,7 +5,7 @@ export interface PageParams {
 }
 
 export function parsePageParams(query: unknown): PageParams {
-  const q = (query ?? {}) as Record<string, unknown>;
+  const q = typeof query === 'object' && query !== null ? query as Record<string, unknown> : {};
   const rawPage = Number(q.page);
   const rawSize = Number(q.pageSize);
   const page = Number.isFinite(rawPage) && rawPage >= 1 ? Math.floor(rawPage) : 1;
