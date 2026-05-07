@@ -1,0 +1,26 @@
+tests/api/middleware/requestId.test.ts
+  6334f1a4b57d44bb 1-24
+src/api/middleware/requestId.ts
+  6334f1a4b57d44bb 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "b109d7861efd4e06ea0d2bd53dac29c9ec7b2b97",
+  "prompts": {
+    "6334f1a4b57d44bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91ce7981-5aee-48c5-a0d3-f631c30eca60",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 33,
+      "total_deletions": 0,
+      "accepted_lines": 33,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/973428efbdb4f7bc7958f60ec92f1f2a4120a1171a4d93106a59f9f4fa8be661"
+    }
+  }
+}
