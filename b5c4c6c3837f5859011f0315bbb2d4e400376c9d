@@ -1,0 +1,34 @@
+src/index.ts
+  aa622eeaef2fbc8a 1-74
+src/db.ts
+  aa622eeaef2fbc8a 1-48
+package.json
+  aa622eeaef2fbc8a 7-9,15-25
+.gitignore
+  aa622eeaef2fbc8a 1-4
+tsconfig.json
+  aa622eeaef2fbc8a 1-15
+pnpm-workspace.yaml
+  aa622eeaef2fbc8a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "b5c4c6c3837f5859011f0315bbb2d4e400376c9d",
+  "prompts": {
+    "aa622eeaef2fbc8a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db07dc23-fc7e-45e4-ad8d-15133618b4a7",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "guanchengqian",
+      "messages": [],
+      "total_additions": 157,
+      "total_deletions": 2,
+      "accepted_lines": 156,
+      "overriden_lines": 0,
+      "messages_url": "http://10.1.138.136:9188/cas/de2b61e051c35002e475101c0bcd3b091f3a0e1023e0c9cb9ed2a2d26372c601"
+    }
+  }
+}
